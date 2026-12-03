@@ -2,6 +2,30 @@
 
 Published versions and their changes are also documented on the [GitHub Releases page](https://github.com/standby929/simbuttonbox-release/releases).
 
+## [0.1.0-alpha.4] - 2026-12-03
+
+### Added
+
+- Configurable vJoy device selection in the Advanced tab, with device status and button capacity.
+- Saved device selection and server restart when applying a different device.
+- Automatic selection of a suitable available device when no previous selection or legacy configuration is present.
+
+### Fixed
+
+- Improved recovery from vJoy device acquisition failures.
+- Safer release of vJoy devices during server shutdown.
+
+### Improved
+
+- Detailed vJoy acquisition and release diagnostics.
+- Device availability and button capacity validation.
+- English and Hungarian help and status messages for vJoy configuration.
+
+### Compatibility
+
+- Existing Android clients remain compatible; no Android update is required.
+- Changing the virtual joystick device may require rebinding controls in the simulator.
+
 ## [0.1.0-alpha.3] - 2026-11-27
 
 ### Added
