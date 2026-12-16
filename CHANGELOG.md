@@ -2,6 +2,34 @@
 
 Published versions and their changes are also documented on the [GitHub Releases page](https://github.com/standby929/simbuttonbox-release/releases).
 
+## [0.1.0-alpha.5] - 2026-12-16
+
+### Added
+
+- Game-independent input handling: direct vJoy button numbers and keyboard shortcuts, with a reported vJoy device capacity.
+- Independent Android button configuration and optional telemetry feedback in the Pro editor.
+- A revised fixed 12-button Free layout with brake bias, traction control, camera, pit stop request and MFD controls, plus a refreshed color palette.
+
+### Changed
+
+- Removed the Windows-side game-specific action mapping and function catalog synchronization.
+- The Windows companion forwards inputs directly; users assign game functions in each simulator's control settings.
+- Updated the Windows and Android help, and the Free/Pro comparison to describe the new input model.
+- Live telemetry remains supported for Le Mans Ultimate. Buttonbox inputs do not require a telemetry connection.
+
+### Improved
+
+- Input press/release ordering and cleanup when switching groups, disconnecting or stopping the server.
+- Shared input ownership across connected Android devices, preventing premature release of a shared input.
+- Input capacity validation and prevention of duplicate vJoy numbers within a single Android button group.
+
+### Compatibility
+
+- **Breaking change:** requires the matching Windows and Android 0.1.0-alpha.5 builds. Earlier input protocols are no longer supported.
+- Existing custom Android layouts are not migrated. Recreate Pro layouts with the new editor, and review or rebind controls in the simulator.
+- The new Free layout sends vJoy buttons 1–12; the Windows-side mappings from previous versions are no longer used.
+- The Android app remains in testing; public Google Play distribution and live Pro purchasing are not yet available.
+
 ## [0.1.0-alpha.4] - 2026-12-03
 
 ### Added
