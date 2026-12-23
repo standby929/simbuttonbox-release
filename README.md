@@ -10,11 +10,11 @@ Turn your Android phone or tablet into a wireless button box for PC sim racing. 
 
 [Windows releases](https://github.com/standby929/simbuttonbox-release/releases)
 
-The current Windows alpha is version **v0.1.0-alpha.5**. Download the Windows x64 ZIP and its SHA-256 checksum from the Releases page. This is a self-contained build; no separate .NET runtime installation is required.
+The current Windows alpha is version **v0.1.0-alpha.6**. Download the Windows x64 ZIP and its SHA-256 checksum from the Releases page. This is a self-contained build; no separate .NET runtime installation is required.
 
 The project is currently in alpha testing. The Android app is not yet publicly available on Google Play and is required for live buttonbox use.
 
-> **Important for existing testers:** Windows and Android **0.1.0-alpha.5** must be installed together. The input protocol has changed and older clients are not compatible. Previous custom Android button layouts are not migrated; check your simulator bindings again after updating.
+> **Important for existing testers:** Windows and Android **0.1.0-alpha.6** must be installed together. The input protocol has changed and older clients are not compatible. Previous custom Android button layouts are not migrated; check your simulator bindings again after updating.
 
 ## Features
 

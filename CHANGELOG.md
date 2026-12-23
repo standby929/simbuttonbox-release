@@ -2,6 +2,27 @@
 
 Published versions and their changes are also documented on the [GitHub Releases page](https://github.com/standby929/simbuttonbox-release/releases).
 
+## [0.1.0-alpha.6] - 2026-12-23
+
+### Added
+
+- Detailed server startup error dialogs with troubleshooting instructions.
+- Automatic recovery from temporary startup failures.
+- Identification of applications occupying vJoy devices, when available.
+- Localized error messages in English and Hungarian.
+
+### Improved
+
+- vJoy device conflict handling.
+- Network and TCP port error handling.
+- Server status indicators and technical diagnostics.
+- Help documentation for using vJoy alongside other applications.
+
+### Fixed
+
+- Server startup failures caused by busy vJoy devices no longer
+  require restarting SimButtonbox after the device becomes available.
+
 ## [0.1.0-alpha.5] - 2026-12-16
 
 ### Added
